@@ -48,9 +48,7 @@ class Smartphone extends ElectronicProduct {
     }
 
     double finalPrice() {
-        // Product returns the original price.
-        // ElectronicProduct adds GST.
-        // Smartphone subtracts the exchange discount.
+       
         return super.finalPrice() - exchangeDiscount;
     }
 
