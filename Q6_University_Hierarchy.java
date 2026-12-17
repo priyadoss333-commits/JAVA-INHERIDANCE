@@ -65,9 +65,5 @@ class Main {
         System.out.println("\\nCleanup Process");
         d1.close();
 
-        // Build order: Institution -> College -> Department.
-        // Cleanup order: Department -> College -> Institution.
-        // Cleanup is reversed because the child depends on its parent.
-        // Java has no deterministic destructors; close() is explicit cleanup.
     }
 }
