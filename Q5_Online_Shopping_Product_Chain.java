@@ -26,8 +26,7 @@ class ElectronicProduct extends Product {
     }
 
     double finalPrice() {
-        // Product provides the original price.
-        // ElectronicProduct adds 18% GST.
+        
         return super.finalPrice() * 1.18;
     }
 }
