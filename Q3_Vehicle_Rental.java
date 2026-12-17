@@ -87,7 +87,6 @@ class Main {
 
         System.out.println("\\nTotal Rent: " + c1.calculateRent(5));
 
-        // When a Car is created, the Vehicle constructor runs first.
-        // Java calls super() before executing the child constructor.
+       
     }
 }
