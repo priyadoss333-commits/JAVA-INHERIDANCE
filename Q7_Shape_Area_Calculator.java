@@ -76,6 +76,4 @@ class Main {
     }
 }
 
-// Shape is abstract because it does not represent a specific shape
-// with a meaningful area.
 
